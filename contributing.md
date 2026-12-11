@@ -197,6 +197,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Marvel Rivals · Updated 2026-12-10 · Shared under the MIT License*
+*Marvel Rivals · Updated 2026-12-11 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-10 -->
+<!-- last reviewed 2026-12-11 -->
